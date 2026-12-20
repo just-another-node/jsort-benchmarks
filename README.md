@@ -1,6 +1,6 @@
 # jsort Benchmarks
 
-This profile is purely for running benchmarks of the sorting algorithms in the [https://crates.io/crates/jsort](jsort) crate.
+This profile is purely for running benchmarks of the sorting algorithms in the [jsort](https://crates.io/crates/jsort) crate.
 
 ## How it works
 
