@@ -1,0 +1,21 @@
+[package]
+name = "jsort-benchmarks"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+jsort = "0.1.0"
+rand = "0.10.5"
+
+[profile.dev]
+opt-level = 3
+debug = false
+split-debuginfo = '...'  # Platform-specific.
+strip = "none"
+debug-assertions = false
+overflow-checks = false
+lto = false
+panic = 'unwind'
+incremental = false
+codegen-units = 16
+rpath = false
